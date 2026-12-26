@@ -24,6 +24,7 @@ I enjoy transforming ideas into clean interfaces with a strong focus on design, 
 ![CSS3](https://img.shields.io/badge/CSS3-7A263A?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-7A263A?style=flat-square&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-7A263A?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7A263A?style=flat-square&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-7A263A?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ### Tools
